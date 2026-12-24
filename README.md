@@ -59,6 +59,12 @@ Financial data warehouse and analytics project using MySQL, Pentaho ETL, dimensi
 **Sentiment and Social Network Analysis of X Social Media on the Implementation of the Merdeka Belajar Curriculum in Indonesia**  
 Journal of Advanced Technology and Multidiscipline, 2025.
 
+## Recognition & Intellectual Property
+
+- **Copyright Record (DJKI) — Monitoring Review Google Auto2000**, officially recorded under the Compilation of Works/Data category. Developed during my Business Data Analyst internship at Auto2000 BSD City.
+- **1st Place – Smart City Competition | UNITY #13, Universitas Negeri Yogyakarta (2025)**. Developed a smart land governance solution integrating Blockchain, Smart Contracts, and GIS for Medan City.
+- **3rd Honorable Mention – Scientific Writing Competition (ICT) | UNITY #13**, Universitas Negeri Yogyakarta (2025). Developed a scientific paper on land certification through Blockchain, Smart Contracts, and GIS integration.
+
 ## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/olga-kabsyah-ramadhani)
